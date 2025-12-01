@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c147bf162d2a89409704357c25e7b6c, type: 3}
+  m_Name: Player_Building_Data
+  m_EditorClassIdentifier: 
+  role: 0
+  unitName: 
+  unitSprite: {fileID: 0}
+  unitPrefab: {fileID: 6862845880514453613, guid: e6beb3e452f73f74890897a1fd030c85, type: 3}
+  animatorController: {fileID: 0}
+  maxHealth: 300
+  attackDamage: 15
+  attackRate: 1
+  attackRange: 3
+  agroRange: 5
+  speed: 0
+  energyCost: 5
+  knockbackForce: 0
+  knockbackDuration: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 10
+  healAmount: 15
+  healRate: 1
+  healRange: 4
+  team: 0

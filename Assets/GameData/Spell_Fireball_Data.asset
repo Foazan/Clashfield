@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c597c446785c0f4b9c389167190fe49, type: 3}
+  m_Name: Spell_Fireball_Data
+  m_EditorClassIdentifier: 
+  spellName: Fireball
+  spellIcon: {fileID: -914013280265840472, guid: 67e5b15a70d5ff442a31c3673540511c, type: 3}
+  energyCost: 4
+  projectilePrefab: {fileID: 7480717175255792428, guid: b12d9eb3e0bbed44c81c763f4ac85726, type: 3}
+  projectileSpeed: 7
+  projectileArcHeight: 5
+  spellTravelSound: {fileID: 8300000, guid: 7560876cc7005e4469693706e99c158e, type: 3}
+  explosionEffectPrefab: {fileID: 3976472480587050336, guid: 7cfb269827049144ab01544350057c8e, type: 3}
+  spellDamage: 50
+  spellRadius: 3
+  knockbackForce: 0.5
+  knockbackDuration: 0.2
+  spellDuration: 0
+  pullSpeed: 5
+  pullTickRate: 0
+  spellImpactSound: {fileID: 8300000, guid: b89a896f75215c8429391b2e9025e816, type: 3}
+  spellLoopingSound: {fileID: 0}

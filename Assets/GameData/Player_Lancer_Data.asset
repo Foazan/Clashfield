@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c147bf162d2a89409704357c25e7b6c, type: 3}
+  m_Name: Player_Lancer_Data
+  m_EditorClassIdentifier: 
+  role: 0
+  unitName: Lancer
+  unitSprite: {fileID: -8580444238127179786, guid: 475893501b18cd7409d15c4484ab5a03, type: 3}
+  unitPrefab: {fileID: 6862845880514453613, guid: e6beb3e452f73f74890897a1fd030c85, type: 3}
+  animatorController: {fileID: 9100000, guid: ac756e7bfc0f10e4e98f87c114e87c91, type: 2}
+  maxHealth: 130
+  healthDecayPerSecond: 0
+  attackDamage: 12
+  attackRate: 1
+  attackRange: 1
+  attackSound: {fileID: 8300000, guid: 08114b6e01444644caed86165f330ead, type: 3}
+  agroRange: 3
+  speed: 4
+  energyCost: 3
+  knockbackForce: 0.2
+  knockbackDuration: 0.1
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 10
+  healAmount: 15
+  healRate: 1
+  healRange: 4
+  healSound: {fileID: 0}
+  unitToSpawn: {fileID: 0}
+  spawnInterval: 3
+  team: 0

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c597c446785c0f4b9c389167190fe49, type: 3}
+  m_Name: Spell_Tornado_Data
+  m_EditorClassIdentifier: 
+  spellName: Tornado
+  spellIcon: {fileID: -5902023391469159229, guid: 750365a5bc4480c40b2daa837ecc1748, type: 3}
+  energyCost: 3
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 15
+  projectileArcHeight: 5
+  spellTravelSound: {fileID: 0}
+  explosionEffectPrefab: {fileID: 6944219451527051036, guid: 2e641785bf3da0848a811675ec113c78, type: 3}
+  spellDamage: 0
+  spellRadius: 10
+  knockbackForce: 0
+  knockbackDuration: 0
+  spellDuration: 4
+  pullSpeed: 5
+  pullTickRate: 0.2
+  spellImpactSound: {fileID: 0}
+  spellLoopingSound: {fileID: 8300000, guid: 728f62da088b0dc419745c285c05cc9f, type: 3}

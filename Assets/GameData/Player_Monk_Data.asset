@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c147bf162d2a89409704357c25e7b6c, type: 3}
+  m_Name: Player_Monk_Data
+  m_EditorClassIdentifier: 
+  role: 1
+  unitName: Monk
+  unitSprite: {fileID: 4944230376442633554, guid: b174bd8a8258b7a4495f8f2626c94909, type: 3}
+  unitPrefab: {fileID: 6862845880514453613, guid: e6beb3e452f73f74890897a1fd030c85, type: 3}
+  animatorController: {fileID: 9100000, guid: ed7d435189a82674e8994b9f7d634aa1, type: 2}
+  maxHealth: 120
+  healthDecayPerSecond: 0
+  attackDamage: 0
+  attackRate: 1
+  attackRange: 4
+  attackSound: {fileID: 0}
+  agroRange: 100
+  speed: 4
+  energyCost: 4
+  knockbackForce: 0
+  knockbackDuration: 0
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 10
+  healAmount: 25
+  healRate: 1
+  healRange: 6
+  healSound: {fileID: 8300000, guid: afa79793c34693b42b4adaf040a096a4, type: 3}
+  unitToSpawn: {fileID: 0}
+  spawnInterval: 3
+  team: 0
